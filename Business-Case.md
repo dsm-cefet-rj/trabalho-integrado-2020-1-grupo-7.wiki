@@ -1,6 +1,5 @@
 ### Sumário Executivo 
 
- 
 
 ### Declaração de problema ou necessidade 
 
@@ -14,9 +13,9 @@ Esse projeto busca desenvolver um sistema no qual os usuários possam criar anú
 
  
 
-### Custos ??? 
+### Custos
 
-*** Acredito que o custo desse projeto seria na forma de horas mais, pois aquelas fórmulas que o Diogo mostrou em aula sobre ROI , na minha opinião, não se aplicaria ao projeto (Igor) 
+Esse projeto, por ser um trabalho de graduação, nao terá gastos monetários, o andamento depende exclusivamente das horas alocadas por cada aluno no desenvolvimento, gerenciamento, teste e documentação do projeto.
 
  
 
