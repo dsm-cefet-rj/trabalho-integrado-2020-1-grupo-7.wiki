@@ -1,0 +1,1 @@
+Por se tratar de um projeto envolvendo partes voluntárias, não há recursos financeiros envolvidos inicialmente. Os recursos disponibilizados serão as horas de trabalhos alocados para cada membro da equipe. 
