@@ -1,4 +1,4 @@
-### Sumário Executivo 
+Este projeto tem como objetivo o desenvolvimento de um sistema de venda de artigos novos ou usados. O programa será desenvolvido utilizando as tecnologias React e node.js. O desenvolvimento, tal qual o gerenciamento, teste e documentação serão feitos por alunos inscritos nas respectivas matérias no curso de Ciência da Computação do CEFET/RJ.
 
 
 ### Declaração de problema ou necessidade 
