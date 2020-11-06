@@ -2,10 +2,10 @@
 Nesta seção será apresentado os testes de aceitação para cada um dos requisitos do sistema.
 
 ## 1. Criar Conta
-> Fluxo Principal:
-> Dado: que não existe o usuário cadastrado no sistema;
-> Quando: o usuário insere o e-mail, login e senha (informações necessárias para cadastro);
-> Então: o usuário é cadastrado no banco de dados com sucesso.
+Fluxo Principal:
+Dado: que não existe o usuário cadastrado no sistema;
+Quando: o usuário insere o e-mail, login e senha (informações necessárias para cadastro);
+Então: o usuário é cadastrado no banco de dados com sucesso.
 
 2. Efetuar Login
 Fluxo Principal:
