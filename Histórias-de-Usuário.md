@@ -9,4 +9,3 @@
 
 ### Como um comprador, eu quero poder visualizar opções de itens à venda no serviço, para que eu possa escolher um deles e decidir se irei comprar.
 ### Como um comprador, eu quero poder filtrar os resultados da minha pesquisa por itens, para que eu possa selecionar categorias específicas de itens que me interessam enquanto estou navegando pelo serviço.
-### Como um comprador, eu quero poder 
