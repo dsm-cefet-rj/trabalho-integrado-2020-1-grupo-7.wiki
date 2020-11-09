@@ -2,9 +2,7 @@
 
 ### História de Usuário 1
 > **Como** um usuário do serviço
-
 > **Quero** poder criar uma conta 
-
 > **Para** que consiga utilizar o serviço
 
 ### História de Usuário 2
