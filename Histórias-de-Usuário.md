@@ -23,19 +23,35 @@
 ### História de Usuário 5
 > **Como** um vendedor <br/>
 > **Quero** poder visualizar meus anúncios <br/>
-> **Para** consiga ter um controle sobre o que estou vendendo, por quanto, se alguém está com dúvidas, etc. <br/>
+> **Para** que consiga ter um controle sobre o que estou vendendo, por quanto, se alguém está com dúvidas, etc. <br/>
 
 ### História de Usuário 6
 > **Como** um vendedor <br/>
 > **Quero** poder atualizar meus anúncios existentes <br/>
-> **Para** possa modificar dados do anúncio, como preço, opções de pagamento, etc. <br/>
+> **Para** que possa modificar dados do anúncio, como preço, opções de pagamento, etc. <br/>
 
 ### História de Usuário 7
 > **Como** um vendedor <br/>
 > **Quero** poder excluir meus anúncios existentes <br/>
 > **Para** poder desistir de vender algum item <br/>
 
+### História de Usuário 8
+> **Como** um comprador <br/>
+> **Quero** poder visualizar opções de itens à venda no serviço <br/>
+> **Para** que possa escolher um deles e decidir se irei comprar <br/>
 
-### Como um comprador, eu quero poder visualizar opções de itens à venda no serviço, para que eu possa escolher um deles e decidir se irei comprar.
-### Como um comprador, eu quero poder filtrar os resultados da minha pesquisa por itens, para que eu possa selecionar categorias específicas de itens que me interessam enquanto estou navegando pelo serviço.
-### Como um comprador, eu quero poder comprar os produtos que selecionei, para que 
+### História de Usuário 9
+> **Como** um comprador <br/>
+> **Quero** poder filtrar os resultados da minha pesquisa por itens <br/>
+> **Para** que possa selecionar categorias específicas de itens que me interessam enquanto estou navegando pelo serviço <br/>
+
+### História de Usuário 10
+> **Como** um comprador<br/>
+> **Quero** poder comprar os produtos <br/>
+> **Para** que possa comprar produtos <br/>
+
+### História de Usuário 11
+> **Como** um comprador<br/>
+> **Quero** poder comprar um produto da página <br/>
+> **Para** que possa comprar produtos do serviço <br/>
+
