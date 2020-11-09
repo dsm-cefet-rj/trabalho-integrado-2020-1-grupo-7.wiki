@@ -1,11 +1,11 @@
 ## Histórias de Usuário
 
 ### História de Usuário 1
-**Como** um usuário do serviço
+> **Como** um usuário do serviço
 
-**Quero** poder criar uma conta 
+> **Quero** poder criar uma conta 
 
-**Para** que consiga utilizar o serviço
+> **Para** que consiga utilizar o serviço
 
 ### História de Usuário 2
 **Como** um usuário do serviço
