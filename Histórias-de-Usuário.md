@@ -6,9 +6,9 @@
 > **Para** que consiga utilizar o serviço <br/>
 
 ### História de Usuário 2
-**Como** um usuário do serviço
-**Quero** poder criar uma conta 
-**Para** que consiga realizar compras e vendas
+> **Como** um usuário do serviço <br/>
+> **Quero** poder criar uma conta <br/>
+> **Para** que consiga realizar compras e vendas <br/>
 
 ### História de Usuário 3
 
