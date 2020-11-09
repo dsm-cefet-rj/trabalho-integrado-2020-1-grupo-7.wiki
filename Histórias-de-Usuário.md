@@ -47,11 +47,21 @@
 
 ### História de Usuário 10
 > **Como** um comprador<br/>
-> **Quero** poder comprar os produtos <br/>
-> **Para** que possa comprar produtos <br/>
+> **Quero** poder comprar um produto da página <br/>
+> **Para** que possa comprar produtos do serviço <br/>
 
 ### História de Usuário 11
 > **Como** um comprador<br/>
-> **Quero** poder comprar um produto da página <br/>
-> **Para** que possa comprar produtos do serviço <br/>
+> **Quero** poder avaliar um produto <br/>
+> **Para** que possa deixar minha opinião sobre um produto específico <br/>
+
+### História de Usuário 12
+> **Como** um comprador<br/>
+> **Quero** poder avaliar um vendedor <br/>
+> **Para** que possa deixar minha opinião sobre um vendedor específico <br/>
+
+### História de Usuário 13
+> **Como** um comprador<br/>
+> **Quero** poder visualizar as informações do vendedor <br/>
+> **Para** que possa ver os dados de vendas anteriores do vendedor <br/>
 
