@@ -7,23 +7,34 @@
 
 ### História de Usuário 2
 > **Como** um usuário do serviço <br/>
-> **Quero** poder criar uma conta <br/>
-> **Para** que consiga realizar compras e vendas <br/>
+> **Quero** poder excluir minha conta <br/>
+> **Para** que o serviço deixe de ter minhas informações cadastrais <br/>
 
 ### História de Usuário 3
+> **Como** um usuário do serviço <br/>
+> **Quero** poder atualizar meus dados cadastrais <br/>
+> **Para** que possa manter meus dados em dia <br/>
 
 ### História de Usuário 4
+> **Como** um vendedor <br/>
+> **Quero** criar anúncios novos <br/>
+> **Para** que consiga vender meus produtos <br/>
 
 ### História de Usuário 5
+> **Como** um vendedor <br/>
+> **Quero** poder visualizar meus anúncios <br/>
+> **Para** consiga ter um controle sobre o que estou vendendo, por quanto, se alguém está com dúvidas, etc. <br/>
 
-### Como um usuário do serviço, eu quero poder criar uma conta para que eu consiga realizar compras e vendas.
-### Como um usuário do serviço, eu quero poder excluir minha conta para que o serviço deixe de ter minhas informações cadastrais.
-### Como um usuário do serviço, eu quero poder atualizar meus dados cadastrais para que eu possa manter meus dados como endereço, e número de telefone em dia.
+### História de Usuário 6
+> **Como** um vendedor <br/>
+> **Quero** poder atualizar meus anúncios existentes <br/>
+> **Para** possa modificar dados do anúncio, como preço, opções de pagamento, etc. <br/>
 
-### Como um vendedor, eu quero poder criar anúncios novos para que eu consiga vender meus produtos.
-### Como um vendedor, eu quero poder visualizar meus anúncios para que eu consiga ter um controle sobre o que estou vendendo, por quanto, se alguém está com dúvidas, etc.
-### Como um vendedor, eu quero poder atualizar meus anúncios existentes para que eu possa modificar dados do anúncio, como preço, opções de pagamento, etc.
-### Como um vendedor, eu quero poder excluir meus anúncios existentes para que eu possa desistir de vender algum item.
+### História de Usuário 7
+> **Como** um vendedor <br/>
+> **Quero** poder excluir meus anúncios existentes <br/>
+> **Para** poder desistir de vender algum item <br/>
+
 
 ### Como um comprador, eu quero poder visualizar opções de itens à venda no serviço, para que eu possa escolher um deles e decidir se irei comprar.
 ### Como um comprador, eu quero poder filtrar os resultados da minha pesquisa por itens, para que eu possa selecionar categorias específicas de itens que me interessam enquanto estou navegando pelo serviço.
